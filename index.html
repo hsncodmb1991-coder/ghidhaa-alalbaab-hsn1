@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مشروع الكتب — غذاء الألباب</title>
+  <style>
+    body {font-family: Tahoma, Arial; background:#f6faf8; margin:0; padding:20px;}
+    .tabs {display:flex; gap:10px; margin-bottom:20px;}
+    .tab {padding:8px 14px; border:1px solid #ccc; border-radius:8px; cursor:pointer;}
+    .tab.active {background:#10b981; color:#fff; border-color:#10b981;}
+    .card {background:#fff; border:1px solid #ddd; padding:15px; border-radius:10px; margin-bottom:10px;}
+    .muted {color:#666;}
+    .btn {padding:8px 12px; border:none; border-radius:8px; background:#10b981; color:#fff; cursor:pointer;}
+    textarea, input, select {width:100%; padding:8px; margin:5px 0; border:1px solid #ccc; border-radius:8px;}
+  </style>
+</head>
+<body>
+  <h2>📚 مشروع الكتب — غذاء الألباب للسفاريني</h2>
+
+  <div class="tabs">
+    <button class="tab active" onclick="showTab('questions')">الأسئلة</button>
+    <button class="tab" onclick="showTab('benefits')">الفوائد</button>
+    <button class="tab" onclick="showTab('about')">عن الكتاب</button>
+  </div>
+
+  <div id="questions" class="tab-content">
+    <h3>الأسئلة المقالية (20)</h3>
+    <ol>
+      <li><b>ما معنى الإخلاص ولماذا هو أصل الأعمال؟</b><br>الإخلاص هو تصفية القصد لله وحده بلا التفاتٍ لمدح الخلق أو ذمِّهم؛ وهو أصل قبول الأعمال لأن الله لا يقبل إلا ما كان خالصًا صوابًا.</li>
+      <li><b>اذكر طبقات الناس في الأدب الشرعي بإجمال.</b><br>منهم السابقون الذين يلتزمون ظاهره وباطنه، ومنهم المتوسطون، ومنهم المقصرون.</li>
+      <li><b>ما مراتب العلم والتعلم؟</b><br>السماع، الفهم، الحفظ، المذاكرة، التكرار، والعمل به.</li>
+      <li><b>ما أوجه النصيحة لله ولكتابه ولرسوله ولأئمة المسلمين وعامتهم؟</b><br>لله: توحيده وطاعته... لعامتهم: إرشادهم والشفقة عليهم.</li>
+      <li><b>ما أقسام الهداية؟</b><br>هداية الدلالة والإرشاد، وهداية التوفيق والإلهام.</li>
+      <li><b>اذكر شيئًا من آفات اللسان.</b><br>الغيبة والنميمة والفحش والكذب والسخرية.</li>
+      <li><b>ما ضوابط الغيبة؟</b><br>الأصل التحريم، وتستثنى مواضع لمصلحة راجحة.</li>
+      <li><b>ما النميمة وما علاجها؟</b><br>النميمة نقل الكلام للإفساد؛ علاجها تقوى الله وعدم تصديق النمام.</li>
+      <li><b>هل كل ما يتكلم به الإنسان يُكتب؟</b><br>الملكان يكتبان ما يصدر من قولٍ وعملٍ.</li>
+      <li><b>اذكر فوائد غضِّ البصر.</b><br>طهارة القلب، وزكاء النفس، وحفظ الفكر.</li>
+      <li><b>ما مراتب الإنكار؟</b><br>باليد ثم اللسان ثم القلب.</li>
+      <li><b>هل يشترط عدالة الآمر بالمعروف؟</b><br>الأكمل أن يكون عدلاً، لكن الإنكار لا يسقط بتركها.</li>
+      <li><b>ما آداب البدء بالسلام وردِّه؟</b><br>السلام سنّة مؤكدة، وردّه واجب.</li>
+      <li><b>اذكر بعض آداب الاستئذان.</b><br>طرق الباب برفق، الوقوف جانبًا، تعريف المستأذن بنفسه.</li>
+      <li><b>ما خلاصة آداب الأكل والشرب؟</b><br>التسمية، الأكل باليمين، الحمد في النهاية، ترك الإسراف.</li>
+      <li><b>اذكر شيئًا من آداب المسجد.</b><br>خفض الصوت، ترك البيع والشراء، صيانة المسجد.</li>
+      <li><b>ما فضل برّ الوالدين؟</b><br>برّهما من أعظم القُرَب، ويستمر بعد موتهما بالدعاء.</li>
+      <li><b>ما آداب النوم والأذكار؟</b><br>دعاء النوم، نفض الفراش، قراءة الأذكار.</li>
+      <li><b>ما منزلة الذكر والدعاء؟</b><br>الذكر مستحب في كل وقت، والدعاء له أوقات ترجى فيها الإجابة.</li>
+      <li><b>ما حقيقة التوبة وشروطها؟</b><br>الإقلاع عن الذنب، الندم، العزم على عدم العود، ورد الحقوق.</li>
+    </ol>
+  </div>
+
+  <div id="benefits" class="tab-content" style="display:none">
+    <h3>فوائد (10)</h3>
+    <ul>
+      <li>الإخلاص ميزان القبول.</li>
+      <li>مراتب الإنكار: اليد، اللسان، القلب.</li>
+      <li>حراسة اللسان سبب لسلامة القلب.</li>
+      <li>السلام شعار المسلمين وفيه نشر المودة.</li>
+      <li>آداب المائدة: التسمية، الحمد، الأكل باليمين.</li>
+      <li>بر الوالدين باب من أبواب الجنة.</li>
+      <li>القناعة والرضا سبب العز والغنى الحقيقي.</li>
+      <li>فضل الذكر: يحصّن القلب ويدفع الفحشاء.</li>
+      <li>التوبة النصوح حياة للقلب.</li>
+      <li>طلب العلم طريق الرفعة.</li>
+    </ul>
+  </div>
+
+  <div id="about" class="tab-content" style="display:none">
+    <h3>عن الكتاب</h3>
+    <p><b>غذاء الألباب في شرح منظومة الآداب</b> للإمام محمد بن أحمد السفاريني (ت 1188هـ) هو شرح لمنظومة ابن عبد القوي في آداب الشرع.</p>
+    <p>يتناول أبوابًا عديدة: الإخلاص، النصيحة، مراتب العلم، آفات اللسان، الغيبة والنميمة، الأمر بالمعروف والنهي عن المنكر، آداب الأكل والشرب واللباس، بر الوالدين، صلة الرحم، آداب المساجد، الذكر والدعاء، آداب النوم، وآداب النكاح، وغيرها.</p>
+  </div>
+
+  <script>
+    function showTab(tabId) {
+      document.querySelectorAll('.tab-content').forEach(el => el.style.display = 'none');
+      document.getElementById(tabId).style.display = 'block';
+      document.querySelectorAll('.tab').forEach(el => el.classList.remove('active'));
+      event.target.classList.add('active');
+    }
+  </script>
+</body>
+</html>
